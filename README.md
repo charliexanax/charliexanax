@@ -1,7 +1,8 @@
 
 
 
-<img width="1179" height="895" alt="image" src="https://github.com/user-attachments/assets/f7b9cda2-4a2c-4aff-8649-b784f985da4e" />
+<img width="480" height="354" alt="char;oe gof" src="https://github.com/user-attachments/assets/0e5a63b8-01be-406a-bf07-5cfe69cf1d16" />
+
 
 
 
