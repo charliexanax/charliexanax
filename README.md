@@ -1,4 +1,4 @@
-<iframe width="560" height="315" src="https://www.youtube.com/embed/6cOPjp3-xNg?si=IDIO3SJeHQ5qr79p" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 
 
 <img width="480" height="354" alt="char;oe gof" src="https://github.com/user-attachments/assets/0e5a63b8-01be-406a-bf07-5cfe69cf1d16" />
