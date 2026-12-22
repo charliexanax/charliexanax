@@ -6,7 +6,8 @@
 yeah why dont u suck my dick u dumb bitch hahaah swag.
 
 
-<img width="99" height="56" alt="IMG-5841" src="https://github.com/user-attachments/assets/7e4ed80a-3d01-4843-b21d-10175c88b281" /> <img width="99" height="56" alt="657576013-40a84dee-a430-41d9-b38e-86d7a70b7f0d" src="https://github.com/user-attachments/assets/b3dea7c2-e693-4e96-a8e8-5596772b8e54" /><img width="99" height="57" alt="BRONY GIF" src="https://github.com/user-attachments/assets/f4afc39e-09d1-4a7f-93af-f0f64b17d5c4" />
+<img width="99" height="56" alt="IMG-5841" src="https://github.com/user-attachments/assets/7e4ed80a-3d01-4843-b21d-10175c88b281" /><img width="99" height="56" alt="pc" src="https://github.com/user-attachments/assets/2f22f193-0394-45a2-8e46-bb6182f646db" />
+<img width="99" height="57" alt="BRONY GIF" src="https://github.com/user-attachments/assets/f4afc39e-09d1-4a7f-93af-f0f64b17d5c4" />
 <img width="100" height="60" alt="image" src="https://github.com/user-attachments/assets/b142283f-49bf-405f-9de8-8d12dcf45f7f" />
  <img width="99" height="56" alt="image" src="https://github.com/user-attachments/assets/f6d8fcf5-818e-4227-8d44-e9ec5212767a" />
  <img width="99" height="55" alt="image" src="https://github.com/user-attachments/assets/ff805df9-6794-40df-a74d-034676dfe42c" />
