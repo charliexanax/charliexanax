@@ -3,7 +3,7 @@
 
 <img width="480" height="354" alt="char;oe gof" src="https://github.com/user-attachments/assets/0e5a63b8-01be-406a-bf07-5cfe69cf1d16" />
 
-yeah why dont u suck my dick u dumb bitch hahaah swag.
+yeah why dont u suck my dick u dumb bitch hahaah swag. [ponytowns charliexanax](https://github.com/pt-everypony)
 
 
 <img width="99" height="56" alt="IMG-5841" src="https://github.com/user-attachments/assets/7e4ed80a-3d01-4843-b21d-10175c88b281" /><img width="99" height="56" alt="pc" src="https://github.com/user-attachments/assets/2f22f193-0394-45a2-8e46-bb6182f646db" />
